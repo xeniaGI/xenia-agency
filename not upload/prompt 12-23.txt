@@ -1,0 +1,297 @@
+XENIA SITE UPDATE, 12-23-2026
+Open questions first, then notes, your prompt and my responses. The older file is _retired/prompt 12-20.txt.
+
+UNRESOLVED QUESTIONS (updated 12-23, evening)
+1. GoDaddy Payments: you will get back to this. Needed: which are switched on (Amex, Discover, Apple Pay, Google Pay) and the payment link.
+2. Menu sample on Graphic design: it is Casa Reina's own published menu, not our work. Do you have one we made?
+3. Photo of Cheri for the About page: you said you'll send one.
+
+ANSWERED 12-23
+- Agency name: Xenia Agency. Text and logo changed (logo/xenia-agency.png and -light.png; the "Creative Agency" originals are still in the logo folder).
+- Footer email: stays info@xenia-branding.com.
+- Taglines: both on the home page.
+- Emeralds: https://emeraldsinternational.com/, linked on Partners and the home page case study.
+
+CONCERNS
+- The printed Historic Dining Guide still lists Mimi's, so it needs a reprint. Its map also has a typo: "Ctty Gate".
+- The bar cards on Branding (Half Shell Raw Bar, Island Dogs Bar) are real. The concierge name on the back, Marisol Vega, is an example.
+- The graphs on Hospitality and the money chart on Xray are made-up examples, labeled "Example" or "Sample".
+- If Xray figure 1 still misses a thumbnail in your browser, tell me which browser and ad blocker you use.
+
+NOTES FOR LATER
+- Engine name confirmed 12-23: Concierge Engine(TM).
+- Menu wording: you prefer the current layout and will report back.
+- Insights (blog): on hold.
+- FCC: website not up yet; logo coming separately. Add both to the footer when ready.
+- Google and Meta partner badges: add bottom right in the footer once you have partner status.
+- GoDaddy: on invoice.html the button is greyed out. Paste the payment link into its href (search for "PAYMENT LINK").
+- QuickBooks backup page: invoice-quickbooks.html, not linked anywhere. Rename it to invoice.html to use it.
+- The contact form still sends to hello@guestinsiders.com through Formspree.
+- Star map photo: US Geological Survey, public domain. The credit is under the map.
+- Key West logos: in the "kw logo" folder. Originals of the restaurant logos: "restaurant logos/other".
+- Upload from the main "xenia holdings" folder. It always has the latest site. The dated "xenia upload" folders are backups only.
+- Every command is logged in command-log.txt. A few ran directly on 12-23 and were added to the log afterwards.
+
+====================================================================
+
+YOUR PROMPT (12-23) AND THE MESSAGES THAT FOLLOWED IT
+
+our partners page, most logos not showing on dark mode, make another version for each logo to show and update the logos page, remove the data bars under why it works on partners page , theres no data for the bars , also you did not equalize the blue header text on the new material, whatever size the largest blue header is , extrapolate to the rest, under partners page, include large full logo images under fury, ron jon, and emeralds , remove key west from fury logo and have that seperate logo on that section keep the originals in resturant logos folder in a subfolder called other , all as png. backgrounds not removed from the 29 partners listings , remove white background on dark mode and give them a fancy outline or something so you can still see it, get in touch text underneath the logos 50% bigger, industries we serve under hospitality page are not clickable, have it focus and increase size on hover slightly and organize them more neat, what would you like to fill under hospitality , those should be listed on the left in the red green gradient and have relevant images and graphs with them not plain text , thumb 1 on fig 1 xray still missing , fix it, fig 2 needs to look more professional and not just a blank white image (attached example) fig 3 is completly broken, get an older version from a backup where it works dumbass, its sideways jumbled and doesnt spread, and the text is smashed, fig 4 the sub text underneath the pictures are too small and tilted sideways, make it straight and make everything in fig 4 fit to size bigger, have it draw the line when you scroll on fig 5 chart , and draw out the numbers when you scroll by doing the random count up thing like casino then land on the same right numbers, the GI animation intro on refreshing the website can be replaced with an animated Xenia logo in the same style, have the subtext come in with a typewriteer animation then have the main xenia text animate the same way, have it take the same amount of time , keep the green and red bars on the homepage, 
+save all logos from keywestbarcard.com and add to a seperate folder, kw logo, and put the original kw fury logo in there w original ron jon and emeralds also, the 2 bar cards are attached here, from key west , this can be used on the branding page, keep the shover animation, the text on the back is the conceirge writes their name on it so the company knows at the end of the month who to reimburse for all the business, include all info including concierge name but use an random example name on the card in branding page and explain how the funnel works resturant gives out a discount card in the hotels through our concierge engine TM, and replace that ccurent text on the branding page next to shape your logo, and replace the color pallete with these 2 cards color pallete, leave the other stuff on branding page, include info about the concierge discount card engine where applicable and where our branding process is mentioned, hospitality page is not included on the footer, include some gradient bars on the about page and spice it up a bit so its not a text salad, all saints carpentry on portfolio page needs a better gallery page screenshot , take pictures of the induvidual gallery images and put them in 2x2 grid , and the schedule page has nothing pick another , our media 5 historic dining guide the home section should be updated xenia home with the globe, the guide needs to be the picture of the historic dining guide i gave earlier, graphic design page, graphic design and what we design can be made smaller and put side by side to save space , use real examples in the menus brochures, logos, custom design, use ones ive provided or find other for each of the 8, make it looks good, ask more questions if needed and export this prompt, the next 2 responses , and questions and concerns that need updating from the last top of text into a new text doc archive the old one ,
+
+--
+
+add point nemo on the home globe
+
+--
+
+the xray for the 12-14 backup works and is better than the current one so you can use that to repair it, but make sure fig 3 actually moves each layer with scroll and not just static
+
+--
+
+and train your brand can be removed on fig 4 and 5
+
+--
+
+pallidium package needs to be coral pink and white gradient
+
+--
+
+and some pieces of small fire coral there, and adamantine needs to be a steel and red gradient alloy, with a cluster of ore in the top right. osmium can remain unchanged
+
+--
+
+make the subtext on the 3 figs bigger too and bold
+
+--
+
+on guest insiders prices , too much blank space make the gi price sheet text at the top smaller and put the image next to it then theres space for the btotom text
+
+--
+
+constelation page doesnt blink stars on gi prices
+
+--
+
+make the entire constelation block clickable like the chefs kiss block
+
+--
+
+the first page of the historic dining guide minimalistic render you did, the one with the tree not the resturant listing, can be more detailed the image on the right is very choppy and not put togehter well, keep the style just make it more sturctured
+
+--
+
+space out fig 2 on chefs kiss page down the page slighty and slide the text with it ,the scroll action on how we show you off is delayed too far make it move with the screen better towards the middle, remove any mention of mimis crepes from both the HDG and the website , and remake the render of the HDG accordingly
+
+--
+
+prices page dropdown needs to swap places with hospitality
+
+--
+
+removing mimis crepes includes the star map also,. and make the star map more detailed and not just a purple block, use real satelite data to get a bettter picture
+
+--
+
+remove subtext that says tidewyrm tours is made up, put an asterix next to the mention in the main text and say "for example" before it
+
+--
+
+constelation scroll fig 3 needs to scroll action near the middle of the screen not the top
+
+--
+
+red and green gradient to "put your star on the map" at the bottom of the page, and change ALL mentions of the star package to be an extra 300 a month not 400
+
+====================================================================
+
+MY RESPONSE 1 OF 2 (12-23)
+
+Your 12-23 list is built, and the refreshed site is in "xenia upload 2026-12-23". Upload that folder; the version from before today's changes is in "_retired".
+
+I looked at most of the changed pages on desktop, and the main ones on phone and in dark mode. Advertising, Production and Questions only got the automatic checks. Those found no broken links on any page and no sideways scrolling on the 20 pages I tested at phone and tablet widths.
+
+Please check these
+- Xray figure 1: the missing thumbnail showed up fine for me, so I never saw the fault. An ad blocker hiding anything named "ad" is my best guess, so I renamed those parts. Please check it in your browser.
+- Chef's Kiss "fig 2": I took this to be the empty-seats picture. It and its text now sit lower, clear of the brochure.
+- Mimi's: it's off the website, the star map and the brochure pictures, and the guide now says 18 spots. The printed guide still lists it, so it needs a reprint. Its map also has a typo, "Ctty Gate".
+- Star map: it now uses a real US Geological Survey aerial photo with stars at the street addresses. I nudged a few crowded stars so the names stay readable. Raintree, Aunt Kate's and O'Steen's are outside the photo, so arrows at the edge point to them.
+- Graphic design page: the menu sample is Casa Reina's own published menu, not our work. Send one of ours if you'd rather show that.
+- Hospitality graphs: the numbers are made up, and each graph is labeled "Example".
+- All Saints Carpentry: their Questions page replaces the Schedule slide.
+- Point Nemo: it shows on tablets and computers. Phones don't load the globe, same as before.
+
+A few of my commands skipped the command log, so I added them afterwards.
+
+Still need from you
+1. Which name should the site use: Xenia Agency or Xenia Creative Agency?
+2. Should the footer email change to info@xenia-agency.com?
+3. Where should "Your next customer is closer than you think" and "From concept to customer" go?
+4. What is the Emeralds website address?
+5. What is your GoDaddy payment link, and which are on: Amex, Discover, Apple Pay, Google Pay?
+
+These questions, your prompt and this report are in prompt 12-23.txt. My next response still has to be added there, and the old notes file is in "_retired".
+
+====================================================================
+
+YOUR REPLY
+
+Yes, keep it
+
+====================================================================
+
+MY RESPONSE 2 OF 2 (12-23)
+
+"Concierge Engine(TM)" stays as it is, so nothing on the site changed. I took that question off the list in the notes and added both of my responses there. The upload folder is still current.
+
+FOLLOW-UP (prices page)
+"adamantine rock much smaller like a little icon. and the subtext 123 for palladium to osmium the text about the titles isnt bigger"
+Done: the rock is a 44px icon in the card's top right corner; the 01/02/03 lines above the titles went from 13px to 20px, bold, in the card's main text color.
+"actually keep the rock make it slightly smaller nd move it to the bottom right"
+Done: the rock is back near its first size (132px, was 168px) and sits in the card's bottom right corner.
+
+FOLLOW-UP (header tab, QR, Suite)
+"make the selected tab on the header (which one your currently in) appear bolder and easier to tell apart from the others or even a slighty different font too, and make the casa reina qr on gi prices look more like a real qr, change "the suite" to just suite"
+Done: the current tab is a larger bold serif in blue with a thick underline (desktop and phone menu); the QR is a real code for casareinastaug.com (_tools/qr-1223.py); "The Suite" is "Suite" on the Guest Insiders prices and Constellation pages.
+
+FOLLOW-UP (12-23, evening)
+"1. xenia agency
+2. no
+3. home page
+4. https://emeraldsinternational.com/
+5. not relevant yet will get back to that
+
+Hospitality page: make a BNB section on the web design page and have the bnb header link there, stagger the guest journey and draw a line inbetween it with the red gradient like a map (hence journey), during their stay image should be a picture of embassy suites hotel from the street or similar large hotel,
+
+partners page: have each of the 29 platform logos link to thier website, under why it works, make the numbers bigger and stagger the 4 sections in a zigzag shape, add the gradient red green it should be in atleast one place on every page to solidy our style,
+
+under ad placement in ads, remove exp and expansion text, assume all text on there weve already expanded into, stagger them slightly, add some color make every slideshow on ads page slower by about 2 seconds each slide, slide 3 under get talked about show pictures of local magazines not HDG, underline "any other quantitiy is priced by quote and color it , make the estimated roas graph fit to size , underline return on ad spend dollars in for every dollar spent with the red gradient (on the underline not the text) , the blue text above what each strategy (estimated roas in blue) is still small, i told you to get all the blue subtext headers and make them readable , 40% bigger to all ones that havent increased in size yet, and then when you have that if any of them are different size equalize them , put concierge engine banner at the top of advertising , join us buton at the bottom of every page can be colored"
+Done: all of it. Blue headers are 25px everywhere (were 18px), 22px on phones. One setting controls them: --blue-h in css/style.css.
+
+
+--
+
+update the portfolio picture with the new logo , the start animation on refresh make the subtext and main logo appear at the same rate not one after the other, on the home page "your next customer" is terrible remove the clunky box and make it in the same style as everything else on the home page, witha  blue header and descriptive text around it and style it to be transparent so the box doesnt cover the globe, put the case study at the top of the home page underneath  the ancient greek art text, under "from concept to customer:" remove the design with us blue text and put from concept there instead and put a colon at the end of from concept, under ad placement , i meant make the stagger parrelel in columns not a random stagger it looks terrible, remove the color and only add gradient to our 3 most important services under ad placement, resturant times, historic dining guide, and room qr, the join us at the bottom of each page is cropped incorectly theres a red bit to the left side that goes away when hovering , and make the color less harsh 50% opacity, under why it works in partners remove the coloring from numbers 1-4, same with hospitality 1-4 on the guest jounrey , remove the "hotel photo by ___" under hospitality , under industries we serve, make each icon more detailed and each its own unique muted color (muted meaning about 20-30% darker than usual bold colors) with double color pallete, example redwood tree brown and earth vine green, cobalt blue and coral pink, each icon at 65% opacity, and have them not change color when hovered , but still get bigger . make a toggle button with the backgrounds being that color instead of the icon , and ill see what i like, make a watersports specific section under web design and have the icon in hospitality point there instead, make a specific advertising and web plan for watersports companies and sunset charters as their business model is different fom the rest
+
+--
+
+after updating make sendoff.md , dont include rules just a full overview of how the website got from an idea to where it is now, and the full growth strategy for all 3 brands of ours FCC xenia GIG
+
+Done (12-23, late): portfolio home screenshot retaken with the Xenia Agency logo; intro uses the new logo and types the name and AGENCY together; "Your next customer" is a plain section (blue "Our promise" header, headline, text, no box); the case study sits right under the Greek section; the design header now reads "From concept to customer:" (the colon is added automatically, like every blue header); ad places are two even columns, the right one set half a row lower, plain except Restaurant Times, Historic Dining Guide and Room QR codes in a soft gradient; Join us and other gradient buttons fixed (the red sliver came from the gradient repeating under a 1px border) and set to 50% color; partners 01-04 and journey pins 1-4 are plain; hotel photo credit removed; 12 new two-color industry icons at 65%, no color change on hover, still grow, with a "Color the cards instead" switch that remembers the choice; watersports section on web design (#watersports) with a made-up "Coquina Coast Charters" example, the hospitality icon links there; watersports and sunset charter ad plan on advertising (#watersports). New sendoff.md written; the old handover is in _retired/sendoff-handover-2026-12-14.md. Backup before this round: "_backup 2026-12-23 late".
+
+---
+-combine your next customer above emerlads case study put last on the home page above the form drop "our promise" from it  , and "customers are asking" above that 
+
+-your brand made together goes above three brand advantage  
+
+-first is ancient greek art, then creative marketing , then three brands, then conept to customer , then ai numbers , then its emeralds below that then its the form
+
+Done (1223e): home order is now Greek art, creative marketing, three brands, concept to customer, AI numbers, "Your next customer" + Emeralds case study (one section, no "Our promise"), form. Globe stops follow the new order. Followed the full order list, so three brands stays above "Your brand, made together"; asked the owner to confirm.
+Owner confirmed: keep this order.
+
+---
+[two images attached: Florida Concierge Club logo; Guest Insiders Guide phone mockup]
+advertising goes first under the services dropdown, not seo, move seo to the bottom ,
+
+* heres the logo for footer,
+* slide 4 in slideshow 1 under press releases in advertising replace it with the second image the phone
+* under 3 brands one mission, link to guestinsidersguide.com instead of prices 
+* put at the top of gi prices "see the guide" and also link to the website 
+* under florida concierge club take out the paid membership like logo attactions association text, start with connecting local business , insteaf of our partners put join the club and a link ,
+* more case studies under portfolio make a note,
+* services then hospitality , partners , portfolio, pricing last before about then questions is the new order of the pages on header left to right , 
+
+* make a list of top 10 things websites or online business get sued for and fix them on the website then responnd with questions
+
+Done (1223f): services dropdown Advertising first, SEO last; nav Services, Hospitality, Partners, Portfolio, Pricing, About, Questions; FCC logo in footer (day/night: logo/fcc-logo*.png, links partners.html#three); ads PR slide 4 = assets/work/gig-phone.jpg; three brands GI -> guestinsidersguide.com "See the guide", FCC text starts "Connecting local businesses", "Join the club" -> index.html#book; GI prices "See the guide" button at top; portfolio "More case studies are on the way" section (#cases). Legal: privacy.html, terms.html, accessibility.html (footer links), form consent note, ROAS "Terms apply", case study results note, "Platforms we work with" + no-endorsement note, slideshows pause on hover/focus. List in "legal-review 12-23.md". Backup: _backup 2026-12-23 final.
+
+---
+1. for printing its a by client basis, the length of what they want to print will run will be how long they want to print it with  us, otherwise, the constelation, GI website listing, all others its minimum 3 months paid upfront, then monthly if they want to renew for a year we can do case by base , 
+2. clients roas is measured by their ads dashboard over the lifespan of whatever campaign they are currently running, we would need proof either way, and i should update the fine print to say no higher than 6x roas or whatever a decent rate is for yotube ads and it would be lowered for physical ads like newspapers dont have higher returns than physical and assuming they dont run newspaper ads already the roas gurantee doesnt count in that case it only counts for in kind ads so if they run youtube we run youtube better from our recursive strategy
+3. i have more than a written ok, we get paid each month by them to adverstise and they love our websites , dont ask about this again its not your place 
+4. had no idea about a foward issue, download those instead 
+
+5. join the club will go to the FCC website ,
+
+Done (1223g): fonts downloaded to fonts/ (18 woff2, latin + latin-ext) and served from css/fonts.css; no Google font links left. Terms: "How billing works" (#billing) and ROAS conditions (like for like, ads dashboard over the campaign life, proof both sides, ceiling 6x online / 3x print). Billing line on prices and GI prices; ROAS fine print under the promise. Privacy policy no longer lists Google Fonts. Join the club waits for the FCC web address.
+
+---
+[12-24] under your goal in hospitality , remove gradient from each card only add it on hover like a flash animation like the join us hover flash but twinkling color, remove questions page from ASC slides in portfolio, for historic dining guide, the home page should be the homepage for guest insiders not xenia, under portfolio your website here goes at the top of page (selling comes first always), 
+and instead of next for the subtext it should say nothing in blue text ,  on about page make the numbers line up under the first graph, (the 20+ should be lined up on the left with the other numbers) and the graph should have borders insteaf of just being on the page with nothing, replace the names you know image with something including ron jon and fury not just emeralds, 
+"your business is personal" center it to the page, remove gradient box only YOUR should have gradient , give it fancy border, under how we work, the monthly marketing icon is skew make it clean the edges and lines, replace the "your outsourced marketing department" with the one point of contact text under it,  on questions page remove the blue header text at the top, make the first subtext "short answers" bigger and underlined no color, 
+on q , the HDG can be in hotel rooms and airbnbs but its mainly given out by the front desk and concierge as a targeted curated local guide for each city, expand the questions to include this info, under ads, we can say, youtube facebook and more , cuz that landscape is always evolving , also mention the optimized roas in the FAQ,  under FAQ mention the max amount of split payments is 3 over 3 months, this doesnt apply to the initial 3 month period pf the membersjips those are upfront , 
+
+theres another issue is that portfolio page is only websites, make portfolio a dropdown instead, one for websites and keep the original portfolio page, another page for multimedia , one for physical cards, bar cards, and brochures , one for other stuff . 
+hospitality page have destinations go to the chefs kiss page not to gi prices, and have tours and sightseeing go to the star map
+
+Done (1224a): goal cards plain with twinkling gradient + sheen on hover; ASC slides Home + Gallery; HDG first slide = guestinsiders.com home (gi-global-1 shot); "Your website here" first, no eyebrow; about numbers left-aligned in a framed panel, Names you know = Ron Jon / Fury / Emeralds logos, quote centered in a double frame with only "Your" in gradient, clean bars icon, How we work h2 = One point of contact; questions eyebrow removed, lead bigger + underlined; FAQ: HDG handed out by front desk/concierge (new Q), "YouTube, Facebook and more", ROAS optimization, split payments max 3 over 3 months (not the first 3 months); Portfolio dropdown: portfolio.html (Websites), multimedia.html, print.html, other-work.html; hospitality Tours -> constellation.html, Destinations -> dining-guide.html (Chef's Kiss). Backup: _backup 2026-12-24.
+
+
+[12-24 round c] rename cards and brochures to cards and guides; case studies on their own page with business types (Diamonds, Ron Jon, Emeralds, Fury -> Key West Concierge, All Saints ROI under $1,000 -> two $50k jobs, History Illustrations, Tango Mango); partners: Key West Concierge + hotel brands; references (blackdogadvertising.com, keywestsurvivor.com) to a txt + sendoff update; home metrics band (2002, 10-year retention, 25+ years); Fury -> Key West Concierge under Fury with its logo; BD bucket-list logos to "BD logos"; our own brand carousel on home + reverse carousel on partners; 3D backdrop under location and event icons; upscale small logos.
+Done (1224c): case-studies.html + dropdown/footer; print page = Cards and guides; KWC logo built from its compass rose + Caprasimo font (day/night); 15 brand logos trimmed/upscaled in assets/partners/brands; BRANDS list in parts.mjs drives both carousels; hotel/Key West list on partners#logos (Best Western, IHG, Hampton, Renaissance as name tiles); metrics band on home after #brands; .ind__art and .jr__pin 3D backdrops; references.txt; sendoff Stage 5. V=2026-12-24d. Build 27 pages, link check 0 broken, phone widths 356.
+
+[12-24 round f] logos for Best Western, IHG, Renaissance (brand + St. Augustine); "key west quest is the key west concierge logo".
+Done (1224f): 4 logos in assets/partners/brands; KWC logo = Key West Quest art (old built logo moved to not upload/_retired/kwc-built-logo); Key West Quest entry removed; Renaissance St. Augustine added; Hampton still a name tile. V=2026-12-24g. 27 pages, 0 broken.
+
+12-25 round a: "the header tabs dont show on smaller displays"
+Done: tabs now show from 901px wide up (was 1081px); spacing tightened 901-1180px; menu button only under 901px. V 2026-12-25a. 27 pages, 0 broken.
+
+12-25 round b: graphic design panels calmer pictures; rack cards use a Concierge Engine card; logos panel = HI, All Saints Carpentry, GI, GIG (transparent); footer GIG logo transparent with a dark-mode version; footer "Portfolio: websites" -> "Our websites"
+Done: pieces now float on one soft tile color (assets/work/gd/*.webp from _tools/gd-1225b.py); rack cards = Island Dogs engine card; logo cutouts in assets/work/gd/logo-*.webp; logo/gig-logo.png now 840 wide + logo/gig-logo-light.png. V 2026-12-25b. 27 pages, 0 broken, phone 356.
+
+12-25 round c: "the carosel on partners the original one has a roguh reset loop"
+Done: loop was off by half a gap (flex gap) and lazy logos loaded mid-loop, changing the row width. Spacing now per logo, carousel logos load up front. Halfway point = start of second copy on all carousels (partners x2, home). V 2026-12-25d. 27 pages, 0 broken.
+
+12-25 round e: carousel skipping + logos not transparent; Renaissance St. Augustine link (marriott.com jaxrj), remove Renaissance Hotels; KWS/KWC no background; partners borders 50% gradient, hue 10% toward green (hotels) / red (stay platforms), graphs unchanged; remove gradient bar above "Put your business"
+Done: skip was the page stalling up to 0.5s about once a second, from 116 full-size logos (up to 750KB) being shrunk and grey-filtered every frame. Now small transparent carousel logos in assets/partners/m (logos-1225e.py), day+night, no tiles, no filters: 300/300 frames at 16-17ms. All brand logos transparent. Renaissance Hotels retired to not upload/_retired. Borders + bar done.
+12-25 round f: DI logo background removed on case studies; place now inside the type box on every case ("Jewelry · Key West"). Hampton name light in dark mode. V 2026-12-25e. 27 pages, 0 broken, phone 356.
+
+12-25 round g: ROI label red on green side -> no box, soft gradient text; All Saints ROI was not 100x (the $50k jobs are customer acquisition, not profit): about 5-10x gross for the website alone; All Saints text too dark in dark mode; Tango Mango logo supplied.
+Done: wording + stat 5-10x "Gross return, for the website alone"; ROI label is gradient text; dark-mode stat numbers and text lightened; Tango Mango logo transparent, rust lettering by day, cream at night (assets/clients/tango-mango*.png, _tools/tango-1225g.py; original in not upload/_downloads/owner-1225). V 2026-12-25g. 27 pages, 0 broken.
+
+12-25 round h: remove the 100+ box below the Emeralds case study.
+Done: stat box removed (the result line in the steps still says more than 100 first-time customers). 27 pages, 0 broken.
+
+12-25 round h (2): case-studies jump boxes removed; header scales up on wide screens; header link strip scrolls sideways on small screens (dropdowns open below it); menu sheet scrolls; blue labels scale with the screen on every page (24-40px); case study text larger; home Emeralds case has their logo and two real photos from emeraldsinternational.com (shopping bag at the storefront, the in-store workbench; originals in not upload/_downloads/emeralds-1225h); Join us removed from footer; Adamantine crystals rise from the bottom like the Palladium coral; website and advertising notes above the fine print, larger; theme-color follows dark mode (Vercel guidelines). V 2026-12-25h.
+
+12-25 round i: legal notes -> not upload/legal.txt (entity, refunds, cookies, data, COPPA, proof of claims). Fine print neutral grey (#55595a light, #a8adaa dark; 6.2:1 and 8.7:1). Vercel performance list: 450 images given width/height by not upload/_tools/post-1225i.py (runs at the end of build.mjs; all 857 images measured identical before/after at 1280 and 375), main text fonts preloaded, globe loads after page load when idle and not on data-saver. V 2026-12-25i.
+
+12-25 round j: Vercel forms list. Already met: labels, label clicks, Enter submits, errors by fields + focus first, submit never pre-disabled, disabled while sending, autocomplete/types, checkbox pills fully clickable, no blocked typing. Added: Ctrl/Cmd+Enter sends from the message box, values trimmed before sending, no spellcheck on email. Fixed: send-failure message pointed to hello@guestinsiders.com, now info@xenia-branding.com. Skipped (no benefit): placeholders, unsaved-changes warning, idempotency key, password/2FA, select colours. V 2026-12-25j. (Fetch was stubbed in the test; nothing was sent.)
+
+12-25 round k: removed Point Nemo from the home globe (label, coordinates, buoy, mast, rings, pulse). Globe, land, trees and clouds unchanged. js/globe.js + js/globe.bundle.js rebuilt; originals in not upload/backup 2026-12-25k (before Point Nemo removal).
+
+12-25 round l: header keeps scaling on wide screens (was capped near 2400px). Nav height 5vw (72-150px), logo 3.4vw (46-112px), links 1.05vw+2px (15-34px), toggle 2.5vw (44-76px), bar full width. At 2400: nav 120, logo 82, links 27px (was 100/66/21). At 1280 unchanged (72/46/15). V 2026-12-25l.
+
+12-25 round m: Vercel interactions/content list. Added: curly quotes (6 spots: advertising, seo, web-design via pages.mjs), carousels pause on mouse hover, touch-action manipulation + brand tap color, iPhone notch safe-area padding on .wrap and footer (viewport-fit=cover was set with no insets), focus ring on the Join us form inputs. Already met: skip link, focus-visible, 16px inputs, zoom allowed, reduced motion, scroll-padding under sticky header, icon buttons named, one h1, aria-live form status, no transition:all, real links. Skipped: rubber-band off (kills Mac swipe-back), autofocus, translate=no, tooltips/drag/optimistic/URL state (none on site). Padding diff test on 16 pages at 375/1280: no change except the footer fix. V 2026-12-25m.
+
+12-25 round n: removed leftover "03 ·" (social media) and "01 ·" (web design) section numbers; build.mjs now strips them when copying blocks from the retired services page.
+
+12-25 round o: TM after all 65 "Historic Dining Guide" mentions on 11 pages (text, headings, titles, alt text, labels). Done as a post-build step in post-1225i.py so rebuilds keep it.
+
+==== 2026-12-27 round 1227 ====
+Request: white light mode; new GIG logo; brand logos for Xenia/GIG/FCC; PR slideshow bar timing; GD tiles (social post, ads x2, brochure, flyer, rack card from PDF); flyers stacking bug.
+Done:
+- Light mode is white site-wide (bg, nav, menu sheet, footer, glow, panels, tile backgrounds, browser bar color #ffffff, globe rim). Dark mode unchanged.
+- New Guest Insiders Guide logo from guestinsidersguide.com (logo/gig-logo.png + -light.png).
+- Brand name labels -> logos (day/night) on index, about, hospitality (.brands3) and partners cards 02/03 (post-1225i.py).
+- Slideshows: bar and picture share one timer; pause freezes both; resume finishes the time left and restarts the bar at the exact point.
+- Graphic design: 9 tiles, 3 across on computers; tiles step through all pictures one at a time on hover/focus (fixes flyers stacking).
+  Brochures: St. George first. Flyers: Dining/Nightlife/Shopping first. Ads: Make Sure They Find You, Mobile Guide banner, Emeralds. New tile Social media posts: Nights of Lights. Rack cards: hotel guest guide (PDF) replaces Island Dogs.
+- V = 2026-12-27b. Build: 29 pages, 0 broken. Backup: not upload/backup 2026-12-27a (before round 1227).
+
+==== 2026-12-27 round 1227m: home page mobile spacing ====
+Request: "reduce the gaps between messages on the home page for mobile, more readable priority"
+Done (phones up to 720px wide, home page only; computers unchanged):
+- Space between sections 192-260px -> an even 96px (section padding 96 -> 48, hero bottom 72 -> 40, no doubled heading gaps).
+- Text size unchanged (17px body); headings fade in faster (.4s, 10px) so they are not pale while read.
+- Page is 934px shorter on a phone (10595 -> 9661). V = 2026-12-27e. Build: 29 pages, 0 broken.
+
+==== 2026-12-27 round 1227n: hospitality - Marketing consulting and strategy ====
+Request: add the consulting block (pasted copy) to hospitality marketing; "button in gradient style -40% opacity".
+Done: new section #consulting on hospitality.html, right after "We know how visitors decide" (brief-pages.mjs).
+- Left: eyebrow, "Start with a plan.", lead, paragraph. Right card: 6 bullets, "A $995.00 value" line, Book a consultation button -> index.html#book.
+- Button: house gradient (blue to orange) at 60% strength (.btn--grad60), 72% on hover. Full width on phones.
+- Copy as given; only changes: double space removed, "OR" written as "or".
+- V = 2026-12-27f. Build: 29 pages, 0 broken.
+
+[2026-12-30 18:59:18] Round 1230 (home page): agency lead "Your business, our expertise." (full-service line moved to About header); paragraph now "You focus on your business and your guests..." with "advertising and design"; GI card "Visit the guide"; every Join the club link and FCC logo (brand cards, partners, footer) -> https://flconciergeclub.com, new tab; eyebrow "Hospitality marketing since 2002" above Your next customer; Join us lead "...reply by email, or schedule on our calendar."; new checkboxes Ad design, Hospitality marketing, Guest Insiders Guide. TO DO: paste the calendar link into data-booking on #book-form in index.html; site.js then links the calendar words. V 2026-12-30a. Backup: not upload/backup 2026-12-30a.

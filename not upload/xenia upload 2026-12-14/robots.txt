@@ -1,0 +1,10 @@
+# Xenia website: robots rules
+# Every search engine and AI assistant is welcome on the public pages,
+# so ChatGPT, Gemini, Claude, Perplexity and Google can all find and recommend us.
+User-agent: *
+Allow: /
+# Crawler trap: honest robots read this and stay out. Anything that visits it ignored these rules.
+Disallow: /private.html
+
+# Once the domain is live, add the sitemap line, for example:
+# Sitemap: https://www.your-domain.com/sitemap.xml

@@ -1,0 +1,13 @@
+Everything in your 12-23 list is done, and the upload folder is refreshed: "xenia upload 2026-12-23". Upload that one. The version from before today's changes is in _retired.
+
+I checked the changed pages in the preview on desktop and phone, with the main ones in dark mode too. No broken links and no sideways scrolling.
+
+PLEASE LOOK AT THESE
+- Xray figure 1: the missing thumbnail showed up fine for me, so I couldn't see the fault myself. The likely cause is an ad blocker hiding anything named "ad". I renamed those parts. Please check it in your browser.
+- Chef's Kiss "fig 2": I took this to be the empty-seats picture. It and its text now sit lower, clear of the brochure.
+- Mimi's is off the website, the star map and the brochure pictures, and the guide now says 18 spots. The printed guide still has it, so it needs a reprint. The printed map also has a typo: "Ctty Gate".
+- Star map: it now uses a real US Geological Survey aerial photo, with each star at the street address. A few crowded stars are nudged so the names stay readable. Raintree, Aunt Kate's and O'Steen's are outside the photo, so arrows at the edge point to them.
+- Graphic design page: the menu sample is Casa Reina's own published menu, not our work. Send one of ours if you'd rather show that.
+- Hospitality "What would you like to fill?": the graphs are made-up examples and are labeled "Example".
+- All Saints Carpentry: the Schedule slide is now their Questions page. Their Catalog page was blank and their About address opens the Partners page.
+- Point Nemo shows on tablets and computers. Phones don't load the globe, same as before.

@@ -1,0 +1,270 @@
+XENIA SITE UPDATE, 12-20-2026
+Prompt, questions, answers and report, in that order below.
+
+NOTES FOR LATER (update these when ready)
+- FCC website link: the FCC site isn't up yet. Add its link and logo to the footer when it is.
+- FCC logo: not added yet (per answer 8).
+- FCC on the new pages: skipped for now (per answer 11).
+- Google and Meta partner badges: not added (per answer 10). Add them bottom right in the footer once you have partner status.
+- Restaurant Times cover: I couldn't find a St. Johns County "Restaurant Times" online. advertising.html shows a placeholder cover. Send a high-res cover image and I'll swap it in.
+- GoDaddy Payments: not set up yet. On invoice.html the "Pay with GoDaddy Payments" button is greyed out. To turn it on, paste the payment link into its href (search the file for "PAYMENT LINK").
+- QuickBooks backup page: invoice-quickbooks.html. It isn't linked anywhere and is marked noindex. To use it instead, rename it to invoice.html.
+- info@xenia-branding.com: shown in the footer of every Xenia page. The contact form still sends to hello@guestinsiders.com through Formspree until you say to change it.
+- Border style picker: the "Style / Colour" pill next to every decorated border is temporary. To hide all of them, open js/borders.js and set SHOW_PICKER = false. All 48 designs are exported to the "borders" folder (open borders/index.html to see them side by side).
+- Before you upload: the folders _tools, _retired and borders, plus command-log.txt and this txt, upload too if you drag the whole folder. They're harmless, but leave them out if you don't want them public.
+
+====================================================================
+
+YOUR PROMPT (12-20)
+
+-you are now a graphic design and marketing professional, assume this role alongside the expert coding so we can solve this problem together ! I apreciate all the help ! important BEFORE ANY ACTION IS TAKEN , respond with a list of questions about specific actions to take or if addiontial clarification info is needed , do not manufacture questions that have no answer, if you have no questions and would like to proceed i will aprove it
+--
+-legal disclaimer: our team of lawyers will be reviewing the full website and related materials created before publication, copy protection is not your current concern, do not mention this further
+--
+-export this prompt and your next full response into a txt document inside the next xenia upload folder named "prompt 12/20" , a new upload folder "xenia upld 12/20 FCC/GI intg v1"
+--
+step 1: declutter:
+--remove join us button from the header ,
+--remove (3 services one team) section from the services page,
+
+-- have the questions page include new frequently asked questions on the new services and backlink to them
+
+
+FOOTER: add contact email info@xenia-branding.com to every page footer, add google and meta partner logos bottom right, 
+add the three logos in attached image aswell
+
+
+step 2 remodel pages
+PRICING: make the pricing tab a clickable drop down , containing the gi prices, the original pricing page, and invoicing page tab (pay your invoice online header ) create a decorated border around the GI prices section of the page, (attatched), under the invoicing tab include a section breakdown for the web design costs, with a special border, and have the web design page backlink to it also, add hello@guestinsiders.com to the new GI pricing page footer
+
+* Hosting fee (including domain)
+* Design fee
+* choice of hosting platform (sqaure and shopify are extra)
+* SEO
+* Link to designs
+* landing pages
+* funnel map
+
+
+
+SERVICES : the original xray page can now be moved to the new branding page under the services drop down, the original services page will not remain intact but the rest of the services will be rendered to thier own pages (i.e fig 01 websites:) goes to the web design drop down page
+-- add tabs dropdown under services tab, each going to thier own page,
+
+* SEO
+* advertising
+* production
+* branding
+* social media
+* graphic design
+* web design
+
+
+
+SOCIAL MEDIA: move fig 03 (youtube and facebook ads) to the new social media page drop down under services, make no changes to the style and "see how we make an ad" underneath that can be Included in the move
+
+BRANDING: -include multi media section under branding in the services dropdown, MENUS and PRINT PRODUCTION can go under materials section of branding page, seperated by border ,
+------
+PRODUCTION: (how we grow your business) can go under the new production page, the current branding tab will have its contents moved to the branding page dropdown,
+---
+ADVERTISING: include estimated ROAS for each of the following ad strategies and on the social media page with the social media youtube and facebook ads section include estimated ROAS for each of the following business type (construction, gym, local resturant, clothing/boutique, salon, bar, watersports) and explain in a brief summary how our MULTI PRONG APPROACH, of running your choice of, TV AD, NEWSPAPER/MAGAZINE, GI WEBSITE, HISTORIC DINING GUIDE, and others , increases your ROAS and your chance of being seen by your businesses DREAM CUSTOMER, and how we are uniquely suited to BOTH LOCAL AND INTERNATIONAL ADVERTISING THROUGH OUR MULTI PLATFORM APPROACH.
+-each section should have its own slideshows explaining what it does similar to the current services and branding pages, under advertising (each in their own section)
+
+* public relations
+* guest insiders guide
+* historic dining guide
+* direct mail/postcards (18cents per mailing)
+* ad placement
+
+include "get placed in local magazines!" at the top of the page (ad placement on social media and in publications like the st augustine resturant times (find an image of the cover of resturant times and attach it in high res)
+
+---
+REFERENCES: guestinsidersguide.com, and guestinsders.neocities.org websites can be researched respectivly to see how you should design these resources and sections. (we own all material under both these websites,)
+-- take the contact form style at the bottom of the homepage for meerkatmediagroup.com and remake our to be like that for light and dark mode, make it in our colors not yellow, have a dark blue and orange option for light mode and black for dark,
+---
+
+====================================================================
+
+MY QUESTIONS
+
+I have questions before I start. Answers like "1a: yes" are fine. Anything you skip, I'll leave as described in brackets.
+
+**Setup**
+1. Windows doesn't allow "/" in file or folder names. Can I use **`prompt 12-20.txt`** inside a folder called **`xenia upld 12-20 FCC-GI intg v1`**?
+2. Should the txt hold your prompt plus this list of questions, since this is my next full response? Or would you rather it hold my report after the work is done?
+3. Should I make the changes in the main `xenia holdings` folder, then copy the full site into the new upload folder, as we did last time?
+4. Defender blocked one of my commands last time, so I'll ask before running anything. The work needs file copies, Node scripts that rebuild pages, Python image crops, and the local preview server. Am I cleared for those? I'll avoid network lookups through Git Bash.
+
+**Footer and logos**
+5. Footers currently show hello@guestinsiders.com and 904-347-5955. Should **info@xenia-branding.com** replace hello@ on the Xenia pages, with hello@ kept only on the GI prices page? Or should both appear everywhere?
+6. Is **xenia-branding.com** now the site's main address? Page addresses, sharing links and social preview tags would then point to it.
+7. The "Xenia Creative Agency" logo in your image is new. Should it also replace the current header logo (GI mark + "Xenia"), or go in the footer only?
+8. Can you send the three logos as separate files, ideally SVG or large PNG? Your image is fairly small, so crops from it would look soft. [I'll crop from your image.]
+9. Where should each footer logo link? I need the Florida Concierge Club web address and the Guest Insiders address.
+10. For the Google and Meta partner logos, do you have the official badge files from your Google Partners and Meta Business Partners accounts? Those badges come from each partner dashboard.
+11. Should Florida Concierge Club appear anywhere besides the footer logo, given "FCC/GI integration" in the folder name? If so, what should it say?
+
+**Pricing dropdown**
+12. **Pay your invoice online:** what do clients pay through? For example a Square, Stripe or PayPal invoice link, or QuickBooks. I need the link or the provider. [I'll build the page with a placeholder button.]
+13. The web design cost breakdown needs prices for each item. What should I show for:
+    - hosting including domain (now $100–500/mo)
+    - design fee (now $1,000–15,000)
+    - the Square and Shopify surcharge
+    - SEO
+    - landing pages
+    - funnel map
+
+    And where should "Link to designs" point: a portfolio page, a Google Drive folder or something else?
+14. I'll redraw your border as a crisp vector with the same swirls, sparkle stars and dots. Should it stay that terracotta brown or use the site colours? Should it frame the whole GI prices page or only the price cards?
+15. What should the web design breakdown's "special border" look like: a different hand-drawn style, a gold double rule, something else? [I'll do a simpler version of the swirl border.]
+
+**Services dropdown (7 pages)**
+16. Here's how I'd map the existing content. Is this right?
+    - Fig 01 Websites → Web design
+    - Fig 02 Branding and print + the current Branding page → Branding
+    - Fig 03 YouTube and Facebook ads + "See how we make an ad" → Social media
+    - Xray → Branding
+    - "How we grow your business" → Production
+17. Should services.html be deleted, or kept as a short overview page linking the 7 pages? Old links to it (footer, homepage) would point to the new pages either way.
+18. Should Xray become a section inside the Branding page, or stay its own page linked from Branding? It has a long scroll animation, so a separate page keeps Branding light. [Separate page.]
+19. **SEO** and **Graphic design** have no content yet. What do they include, and do they have prices?
+20. **Production:** besides "How we grow your business", what does it cover: video or TV ad shoots, photography, print runs?
+21. **Multimedia** on the Branding page: what does it include (video, photography, drone, motion graphics)?
+
+**Advertising and ROAS**
+22. ROAS numbers will be read as promises. Should I use figures you give me, or industry benchmarks with sources, labelled "estimated"?
+    - Advertising page: estimates for public relations, Guest Insiders Guide, Historic Dining Guide, direct mail and ad placement.
+    - Social media page: estimates for construction, gym, local restaurant, clothing/boutique, salon, bar and watersports.
+23. For the multi-prong section:
+    - Does Xenia already place TV ads? If so, on which stations?
+    - Which newspapers and magazines can you place clients in?
+    - What else falls under "and others"?
+24. **Direct mail at 18¢ per mailing:** does that include printing and postage? Is there a minimum quantity?
+25. **Public relations:** what's included (press releases, media pitching, events)?
+26. Is the publication's exact name **St. Augustine Restaurant Times**? Do you have a high-res cover file? If not, may I search for it and download the cover from the publisher's site? I'll tell you the file and source before downloading.
+27. Slideshow images for the five advertising sections: should I use photos from the Guest Insiders sites and the GI folder, or will you supply them?
+
+**References and contact form**
+28. Please confirm the reference addresses: **guestinsidersguide.com** and **guestinsiders.neocities.org**? Earlier we used guestinsiders.com and insidersguideglobal.neocities.org.
+29. How should the form colours work?
+    - Light mode: a dark blue panel with orange buttons and accents, and dark mode black. Or should visitors switch between a blue and an orange version?
+    - Should this blue and orange stay on the form, or also become accents elsewhere on the site?
+30. Should the form now send to **info@xenia-branding.com**? That needs a new Formspree form you create and verify with that address. The current one still isn't delivering email.
+
+**Header**
+31. With Join us gone from the header, the form is reached from the homepage and footer. Should a "Contact" text link sit in the nav instead, or nothing?
+
+Once you've answered, I'll save this list to the txt and get started.
+
+====================================================================
+
+YOUR ANSWERS
+
+1: yes use dash over slash simple error
+2; include questions and next repsonse in the same doc . just seperate it by paragraph spacing and some ====== borders to make it readable
+3; sure change the original folder so i can drag and drop it and its not outdated, so actaully theres no need to make the seperate folder, that one will be made when i make a backuo of the current site to make a new version,
+4: cleared for commands, dont wait to ask for each one, but i want a log of each one used in a seperate text file in the website folder for accountability
+5-6: replace hello with xenia for the xenia website footer, keep hello on GI pricing page , xenia email is not the sites curernt mailing email so wait until i say to change it, 
+7: move the GI monogram to the footer and replace the one in the header top left with the full xenia branding logo 
+8: the concierge club logo is on a seperate account and will be sent later, dont worry about including it now
+9:footer logo GIG will link to guestinsidersguide.com, and xenia is this website, FCC website is not up yet ignore that, leave a note at the top of the text doc in folder saying to update that later
+10: ignore this make another note for later
+11: FCC will be appearing in new pages , undecided right now skip this make a note
+12: it will be godaddy payments, or quickbooks, make the quickbooks a seperate backup one in the folder for later, godaddy not set up yet,
+13: these are mostly dependent on your website, how big it is, what platform your hosting on, to start each domain is different cost per year through namecheap or godaddy so that has to be listed as "quote" or "variable" HOWEVER most domains are similar in price if not taken by someone else so we can add (starting at 250 a year (inq for quote) , cuz bare minimum is like 20 a year for domain and 150+ for good host and we work with premium clients,  we will add a most likely 20% or higher mark to the hosting cost also, design fee depends on complexity and scale, do you want animations/custom video for your website? how many pages? how are they orientated? lets start with 500 for a one page design fee , plus (100 per page minus 5% of 100 per page) as a starting cost , and quote from there, square and shopify are 40 a month minimum to host, so the 250 a year minimum is unaccaptable here, we can say "depends on the plan" also, and "inq for quote" same as before , this time ill say change the wording to be , instead of a sphopify and square "upcharge" , include that in the section where you choose YOUR host , and under all the other hosts (list them in a row) , shop and square will be minimum 1k per year to start. which is quite generous, its usually 120 minimum a month to host without retainer, so well go from there can even say its a discounted price compared to the 120 a month as a christmas deal, but dont have that at the top of the page only when they check the price, be classy. SEO cost is variable, depends on where they want backlinks we can get them in multiple local websites, and how aggresive thier advertising plan is, we usually would talk about this on the first or second sales call meeting, so ill say variable here, very personal, landing page can be included in design fee (500 for one page or the first page) minimum have that be listed under the design section insteaf of its own section thanks, funnel map, assuming their business is steady enough already to have a funnel we will discuss funnel action in depth with them on the sales call, usually this is included in our final rate of around 15k biling for time aswell, but for purpose of transparent pricing we can say funnel is "included" at no extra charge because this is business plan discussing and we dont want to double charge for the same service,
+14; PORTFOLIO can be its own new tab on the header, with links to all current and future websites and projects made by yours truly, 
+https://www.historyillustrations.com/  and https://www.allsaintscarpentry.com/ can also be included on this new page in their own sections seperated by decorated border, use terracota brown, make different versions in red and black and site colors, emerald coast gradient, grotto gray , marble and granite , etc make 15 variations and dark blue and orange for light mode, export the multiple designs to thier own folder and add a temporary button next to all borders so i can toggle between them to see which ones fit each section best do this for all seperate borders, 
+15: make all 3 of these, suprise me (wink)
+16: correct
+17: remove services mention on footer and other places and instead include clickable links to each of the new induvidual pages instead, 
+18: see 20:
+19: menues , brochures, flyers , promotions, logos, custom design,  ads that convert, rack cards, under graphic design with examples from guestinsiders or make example in the style of the xray page as placeholders, SEO find examples of appropiate SEO for our different customers and categorize it like what i said for marketing example, watersports, resturants, boutique, bars, coffee shops, and hotels each get thier own categories and space on the page  with ROAS examples and SEO exmaples Keyword examples , include the full terminology for SEO, add web optimization and AI search, as categories in this page, use merrket media as reference for info on this and blackdogadvertising in key west as reference, 
+20:  tricky, show a non scroll preview of xray at the bottom of production and have it link to its own page with full demo , but do not put the xray page on the header too cluttered, can include as a linked page seperate on the footer underneath services , it covers tv , ad , , print runs, 
+21: include drone, photography, motion graphics, grafitti (wink) 
+
+22: ROAS numbers are not promises now they are estimates, the promise was "We will beat your current ROAS in certain cases or your fee is returned" do not twist our words,  22a estimates for GIG and HDG do not apply those are our businesses (see guestinsidersguide.com) 22b fine
+23: we will be outsourcing this step, include a sample list for now as placeholders, trolley tours, destination florida , resturant times,  travel host, visit florida , (for now) include any others we might want to expand into in paranthesis with "exp" 
+24: includes p&p min 10k
+25: include all and include our own media 
+
+26:the name is resturant times and its based in st johns county if you cant find a picture i will provide one make a note in the txt file at the top and alos export my prompt further down in the text files
+27: use available media will change if needed
+28: the new website names are correct
+29: correct
+30. email not ready send to hello for now
+31: nothing 
+
+additional: make sure historic dining guide and guest insiders guide are listed on the advertising pages as our created media and reference it under any mention of multimedia , reply with more questions if neccasary but do not stop working to say questions, do these things and report back with questions after
+
+====================================================================
+
+REPORT: WHAT WAS DONE
+
+Header and footer (every page)
+- The full Xenia Creative Agency logo is now top left, with a light version for dark mode. The GI monogram moved to the footer.
+- Removed the Join us button from the header. Join us stays in the footer and in the homepage form.
+- Services and Pricing are now dropdown menus (they open on hover, click or keyboard). Portfolio and Questions are plain links. On phones they show as grouped lists in the menu.
+- Footer: info@xenia-branding.com and 904-347-5955 on the Xenia pages; hello@guestinsiders.com on the GI pages (GI prices, Historic Dining Guide, Constellation).
+- The footer links to each of the 7 service pages, with "Xray: how we make an ad" under them. Bottom right: the Xenia logo (links to this site) and the Guest Insiders Guide logo (links to guestinsidersguide.com).
+
+New pages
+- seo.html:
+  - Web optimization, AI search (GEO and AEO), and SEO by business: watersports, restaurants, boutiques, bars, coffee shops and hotels. Each one has keyword examples, SEO examples and an estimated ROAS.
+  - Full SEO terms glossary.
+- advertising.html:
+  - "Get placed in local magazines!" with the Restaurant Times placeholder.
+  - Public relations (including our own media), Guest Insiders Guide and Historic Dining Guide (marked as our media), direct mail (18¢ incl. printing and postage, 10,000 minimum), and ad placement. Each has its own slideshow.
+  - Estimated ROAS (no estimates for GIG and HDG), the promise line, and the multi-prong section.
+- production.html: TV, ads and print runs; "How we grow your business"; a still Xray preview linking to the full demo.
+- branding.html: the old branding content; a Materials section (Menus and Print production, each in a border); a Multimedia section (drone, photography, motion graphics, graffiti) that references GIG and HDG as our created media.
+- social-media.html: the Fig 03 YouTube and Facebook ads block, unchanged, with "See how we make it"; estimated ROAS for the 7 business types; the promise line; the multi-prong section.
+- graphic-design.html: menus, brochures, flyers, promotions, logos, custom design, ads that convert, rack cards (placeholder mockups marked "Sample").
+- web-design.html: the Fig 01 websites block, linking back to the cost breakdown.
+- portfolio.html: History Illustrations, All Saints Carpentry, Guest Insiders Guide, Guest Insiders Global, Historic Dining Guide, and a "your website here" slot. Each is in its own decorated border.
+- invoice.html: "Pay your invoice online" (GoDaddy button waiting for its link) and the web design cost breakdown in the art deco gold border:
+  - Hosting incl. domain from $250/yr.
+  - Design $500, then $95 per extra page; landing page included.
+  - Hosts in a row. Shopify and Square from $1,000/yr; the holiday-rate note only shows after clicking "See Shopify and Square pricing".
+  - SEO variable.
+  - Funnel map included.
+  - Link to the portfolio.
+- invoice-quickbooks.html: the QuickBooks backup (unlinked).
+
+Changed pages
+- services.html is retired (moved to _retired/services.html, not deleted). Nothing links to it now.
+- Homepage: Fig 01 links to web design and Fig 03 to social media. "See everything we make" became a row of 7 service links. The form was restyled after Meerkat's: a full-width dark blue band with orange in light mode, black with orange in dark mode, one column, flat square fields. The checkboxes now list the 7 services. It still sends to hello@ through Formspree.
+- GI prices: the price cards sit inside the hand-drawn terracotta swirl border.
+- Questions: 12 new FAQs, each with a link to its page.
+- Prices: a link to the web design cost breakdown.
+
+Borders
+- 3 styles: hand-drawn swirl, art deco double rule, light flourish.
+- 16 colourways: terracotta, red and black, emerald, emerald coast gradient, grotto gray, marble, granite, dark blue and orange, gold leaf, copper patina, sea glass, coral reef, midnight, sandstone, rose gold, ink.
+- All 48 are in the "borders" folder. The Style / Colour pill beside each border cycles through them and remembers your pick per border in your browser.
+
+Checked
+- Every page at desktop and phone width, in light and dark mode.
+- No broken links and no console errors.
+- One phone overflow on the production page was fixed.
+- Backups of the pages from before this update are in _retired/backup-2026-12-20.
+
+====================================================================
+
+QUESTIONS AND THINGS TO CHECK
+
+1. ROAS figures: the ranges are my planning estimates, not sourced data. They're labelled as estimates on every page. Do you want different numbers for any business type or strategy?
+   - Social media: construction 4–8×, gym 2–4×, restaurant 2–5×, boutique 2.5–4×, salon 3–6×, bar 2–4×, watersports 3–6×.
+   - Advertising: placement 2–4×, direct mail 1.5–3×, PR 2–5×, combined plan 3–6×.
+2. Your promise vs. the prices page: prices.html still says "If we can't beat your current return on ad spend, we refund our fee and keep running your ads for free." That's broader than your wording ("We will beat your current ROAS in certain cases or your fee is returned"). Should I change prices.html to match? I didn't touch it.
+3. Website prices conflict: prices.html (Adamantine) says websites are $1,000–15,000 and hosting $100–500 a month. The new breakdown says design from $500 + $95 a page, and hosting from $250 a year. Which should the prices page show?
+4. Historic Dining Guide count: our pages say 18 restaurants; guestinsidersguide.com says 13. Which is right?
+5. Phone number: guestinsiders.neocities.org shows 386-227-4763; everywhere else uses 904-347-5955. Which is current?
+6. All Saints Carpentry (their live site, not ours to edit here):
+   - The browser tab title reads "All Saints Carpenty".
+   - The newsletter box shows a setup error.
+   - The email looks cut off ("...gmail.co").
+   Want me to list fixes for them?
+7. Hosting platforms on the invoice page: I listed Neocities, Netlify, Cloudflare Pages, WordPress, Squarespace, Wix and GoDaddy, plus Shopify and Square. Add or remove any?
+8. Placement "(exp)" extras are my guesses: hotel in-room TV, visitor center racks, regional lifestyle magazines, airport displays, local radio. Keep, change or remove?
+9. Portfolio pictures: the project cards use drawn placeholders. Do you want real screenshots of each site?
+10. Graphic design samples: these are placeholder mockups. Send any Guest Insiders pieces (menus, rack cards, flyers) you want shown and I'll swap them in.
+11. Once you've picked a border style and colour for each section, tell me and I'll lock them in and remove the picker.

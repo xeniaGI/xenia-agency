@@ -2255,3 +2255,7 @@ h3.brand-logo img { height: clamp(54px, 3.8vw + 14px, 80px); }
 @media (max-width: 900px) { .consult .split { grid-template-columns: 1fr; gap: 24px; } }
 @media (max-width: 480px) { .consult .btn-row .btn { width: 100%; justify-content: center; } }
 .consult .section-head { margin-bottom: 20px; }
+
+/* 1230: the FCC logo links to the club site; the calendar words in Join us */
+.brand-link { display: inline-block; line-height: 0; border-radius: 6px; }
+.brand-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

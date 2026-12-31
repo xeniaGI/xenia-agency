@@ -54,6 +54,13 @@ matchMedia('(min-width: 901px)').addEventListener('change', (e) => e.matches && 
 // booking form: errors under each field, then send it to Formspree (or the mail app until Formspree is set up)
 const form = document.getElementById('book-form');
 if (form) {
+  // 12-30: "schedule on our calendar" becomes a link once the booking link is pasted into data-booking
+  const cal = (form.dataset.booking || '').trim();
+  if (/^https:\/\//.test(cal)) document.querySelectorAll('[data-cal]').forEach((el) => {
+    const a = document.createElement('a');
+    a.href = cal; a.target = '_blank'; a.rel = 'noopener'; a.className = el.className; a.textContent = el.textContent;
+    el.replaceWith(a);
+  });
   form.addEventListener('submit', (e) => {
     const checks = [
       [form.querySelector('#f-name'), (el) => el.value.trim().length > 0],

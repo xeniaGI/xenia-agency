@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Key West Concierge compass rose">
+  <circle cx="50" cy="50" r="33" fill="#FFFEFB" stroke="#24214F" stroke-width="1.6"/>
+  <circle cx="50" cy="50" r="28.5" fill="none" stroke="#8E97D8" stroke-width="1" stroke-dasharray="1 3.47"/>
+  <g transform="rotate(45 50 50)">
+    <path d="M50 21 55.500 44.500 50 50Z" fill="#F6921E"/><path d="M50 21 44.500 44.500 50 50Z" fill="#FFC56B"/>
+  </g>
+  <g transform="rotate(135 50 50)">
+    <path d="M50 21 55.500 44.500 50 50Z" fill="#F6921E"/><path d="M50 21 44.500 44.500 50 50Z" fill="#FFC56B"/>
+  </g>
+  <g transform="rotate(225 50 50)">
+    <path d="M50 21 55.500 44.500 50 50Z" fill="#F6921E"/><path d="M50 21 44.500 44.500 50 50Z" fill="#FFC56B"/>
+  </g>
+  <g transform="rotate(315 50 50)">
+    <path d="M50 21 55.500 44.500 50 50Z" fill="#F6921E"/><path d="M50 21 44.500 44.500 50 50Z" fill="#FFC56B"/>
+  </g>
+  <g>
+    <path d="M50 2 57 43 50 50Z" fill="#0B6F7C"/><path d="M50 2 43 43 50 50Z" fill="#2CC4C9"/>
+  </g>
+  <g transform="rotate(90 50 50)">
+    <path d="M50 2 57 43 50 50Z" fill="#0B6F7C"/><path d="M50 2 43 43 50 50Z" fill="#2CC4C9"/>
+  </g>
+  <g transform="rotate(180 50 50)">
+    <path d="M50 2 57 43 50 50Z" fill="#E8456B"/><path d="M50 2 43 43 50 50Z" fill="#FF8FA6"/>
+  </g>
+  <g transform="rotate(270 50 50)">
+    <path d="M50 2 57 43 50 50Z" fill="#0B6F7C"/><path d="M50 2 43 43 50 50Z" fill="#2CC4C9"/>
+  </g>
+  <circle cx="50" cy="50" r="5.200" fill="#24214F"/>
+  <circle cx="50" cy="50" r="2.200" fill="#FFC56B"/>
+</svg>
